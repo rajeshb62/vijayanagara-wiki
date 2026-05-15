@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 640" width="750" height="640">
+<rect width="750" height="640" fill="#ffffff"/>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .title { font-weight: bold; font-size: 16px; }
+  .sub { font-size: 12px; fill: #495057; }
+  .label { font-size: 13px; }
+  .small { font-size: 11px; fill: #495057; }
+  .tiny { font-size: 10px; fill: #868e96; }
+  .zone-label { font-size: 13px; font-weight: bold; }
+</style>
+<path d="M 380 130 L 380 160" fill="none" stroke="#1e1e1e" stroke-width="2"  />
+<polygon points="380,160 376.8846532615308,152.6315120479769 383.1153467384692,152.6315120479769" fill="#1e1e1e" stroke="none"/>
+<ellipse cx="410.0" cy="390.0" rx="300.0" ry="210.0" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1"  />
+<rect x="160" y="320" width="250" height="200" rx="30" fill="#a5d8ff" stroke="#74c0fc" stroke-width="2" stroke-dasharray="8,5" opacity="0.4"/>
+<rect x="160" y="180" width="250" height="110" rx="30" fill="#ffd8a8" stroke="#ffc078" stroke-width="2" stroke-dasharray="8,5" opacity="0.4"/>
+<rect x="430" y="270" width="180" height="120" rx="30" fill="#b2f2bb" stroke="#8ce99a" stroke-width="2" stroke-dasharray="8,5" opacity="0.4"/>
+<rect x="60" y="460" width="160" height="120" rx="30" fill="#d0bfff" stroke="#b197fc" stroke-width="2" stroke-dasharray="8,5" opacity="0.4"/>
+<ellipse cx="280.0" cy="425.0" rx="15.0" ry="15.0" fill="#ff8787" stroke="#fa5252" stroke-width="2"  />
+<path d="M 170 380 L 290 365 L 390 380 L 450 390" fill="none" stroke="#339af0" stroke-width="2" stroke-dasharray="3,3" />
+<path d="M 190 400 L 290 410 L 370 395 L 440 405" fill="none" stroke="#339af0" stroke-width="2" stroke-dasharray="3,3" />
+<ellipse cx="159.0" cy="404.0" rx="9.0" ry="9.0" fill="#ffc9c9" stroke="#ff6b6b" stroke-width="2"  />
+<ellipse cx="187.0" cy="457.0" rx="7.0" ry="7.0" fill="#fff3bf" stroke="#fab005" stroke-width="2"  />
+<ellipse cx="367.0" cy="487.0" rx="7.0" ry="7.0" fill="#fff3bf" stroke="#fab005" stroke-width="2"  />
+<ellipse cx="217.0" cy="247.0" rx="7.0" ry="7.0" fill="#ffd8a8" stroke="#ff922b" stroke-width="2"  />
+<ellipse cx="297.0" cy="237.0" rx="7.0" ry="7.0" fill="#ffd8a8" stroke="#ff922b" stroke-width="2"  />
+<ellipse cx="186.0" cy="211.0" rx="6.0" ry="6.0" fill="#ffd8a8" stroke="#ff922b" stroke-width="2"  />
+<ellipse cx="82.0" cy="512.0" rx="7.0" ry="7.0" fill="#d0bfff" stroke="#7950f2" stroke-width="2"  />
+<ellipse cx="96.0" cy="536.0" rx="6.0" ry="6.0" fill="#d0bfff" stroke="#7950f2" stroke-width="2"  />
+<ellipse cx="81.0" cy="491.0" rx="6.0" ry="6.0" fill="#d0bfff" stroke="#7950f2" stroke-width="2"  />
+<ellipse cx="111.0" cy="556.0" rx="6.0" ry="6.0" fill="#d0bfff" stroke="#7950f2" stroke-width="2"  />
+<ellipse cx="416.0" cy="346.0" rx="6.0" ry="6.0" fill="#b2f2bb" stroke="#51cf66" stroke-width="2"  />
+<ellipse cx="587.0" cy="207.0" rx="7.0" ry="7.0" fill="#ffc9c9" stroke="#fa5252" stroke-width="2"  />
+<path d="M 530 220 L 490 280 L 450 350 L 410 400 L 330 420" fill="none" stroke="#e03131" stroke-width="2" stroke-dasharray="8,5" />
+<polygon points="330,420 336.3929007556469,415.19054889530526 337.90406589248596,421.2352094426615" fill="#e03131" stroke="none"/>
+<rect x="560" y="445" width="20" height="12" rx="0" fill="#a5d8ff" stroke="#74c0fc" stroke-width="2"  opacity="0.7"/>
+<rect x="560" y="462" width="20" height="12" rx="0" fill="#ffd8a8" stroke="#ffc078" stroke-width="2"  opacity="0.7"/>
+<rect x="560" y="480" width="20" height="12" rx="0" fill="#b2f2bb" stroke="#8ce99a" stroke-width="2"  opacity="0.7"/>
+<rect x="560" y="498" width="20" height="12" rx="0" fill="#d0bfff" stroke="#b197fc" stroke-width="2"  opacity="0.7"/>
+<ellipse cx="567.0" cy="523.0" rx="7.0" ry="7.0" fill="#ffc9c9" stroke="#ff6b6b" stroke-width="2"  />
+<ellipse cx="567.0" cy="541.0" rx="5.0" ry="5.0" fill="#ff8787" stroke="#fa5252" stroke-width="2"  />
+<text x="210" y="62.400000000000006" font-size="28" fill="#1e1e1e"  class="title">The Vijayanagara World — Political Landscape (c. 1440–1537)</text>
+<text x="280" y="99.4" font-size="18" fill="#495057"  class="label">Kingdoms, cities, ports, and contested frontiers</text>
+<text x="370" y="122.8" font-size="16" fill="#1e1e1e"  class="label">N</text>
+<text x="245" y="460.8" font-size="16" fill="#1e1e1e"  class="label">Vijayanagar</text>
+<text x="280.0" y="371.2" font-size="14" fill="#e03131" text-anchor="middle" class="label">Raichur</text>
+<text x="280.0" y="389.4" font-size="14" fill="#e03131" text-anchor="middle" class="label">Doab</text>
+<text x="220" y="374.6" font-size="12" fill="#339af0"  class="label">Krishna R.</text>
+<text x="240" y="424.6" font-size="12" fill="#339af0"  class="label">Tungabhadra R.</text>
+<text x="120" y="401.2" font-size="14" fill="#1e1e1e"  class="label">Goa</text>
+<text x="150" y="474.6" font-size="12" fill="#1e1e1e"  class="label">Bhatkal</text>
+<text x="345" y="507.6" font-size="12" fill="#1e1e1e"  class="label">Pulicat</text>
+<text x="190" y="231.2" font-size="14" fill="#1e1e1e"  class="label">Bijapur</text>
+<text x="280" y="261.2" font-size="14" fill="#1e1e1e"  class="label">Bidar</text>
+<text x="150" y="199.6" font-size="12" fill="#1e1e1e"  class="label">Ahmadnagar</text>
+<text x="50" y="536.2" font-size="14" fill="#1e1e1e"  class="label">Calicut</text>
+<text x="75" y="555.6" font-size="12" fill="#1e1e1e"  class="label">Cochin</text>
+<text x="40" y="479.6" font-size="12" fill="#1e1e1e"  class="label">Cannanore</text>
+<text x="85" y="575.6" font-size="12" fill="#1e1e1e"  class="label">Coulam</text>
+<text x="380" y="344.6" font-size="12" fill="#1e1e1e"  class="label">Udayagiri</text>
+<text x="550" y="196.2" font-size="14" fill="#1e1e1e"  class="label">Ormuz (Persia)</text>
+<text x="350" y="176.2" font-size="14" fill="#e8590c"  class="label">DECCAN SULTANATES</text>
+<text x="490" y="266.2" font-size="14" fill="#2f9e44"  class="label">ORISSA</text>
+<text x="220" y="311.2" font-size="14" fill="#1971c2"  class="label">VIJAYANAGARA EMPIRE</text>
+<text x="60" y="456.2" font-size="14" fill="#6741d9"  class="label">MALABAR COAST</text>
+<text x="415.0" y="269.6" font-size="12" fill="#e03131" text-anchor="middle" class="label">Horse</text>
+<text x="415.0" y="285.20000000000005" font-size="12" fill="#e03131" text-anchor="middle" class="label">trade route</text>
+<text x="560" y="432.8" font-size="16" fill="#1e1e1e"  class="label">Legend:</text>
+<text x="588" y="452.4" font-size="13" fill="#1e1e1e"  class="label">Vijayanagar</text>
+<text x="588" y="470.4" font-size="13" fill="#1e1e1e"  class="label">Sultanates</text>
+<text x="588" y="488.4" font-size="13" fill="#1e1e1e"  class="label">Orissa</text>
+<text x="588" y="506.4" font-size="13" fill="#1e1e1e"  class="label">Malabar Coast</text>
+<text x="582" y="525.4" font-size="13" fill="#1e1e1e"  class="label">Port / Fort</text>
+<text x="582" y="543.4" font-size="13" fill="#1e1e1e"  class="label">Capital</text>
+</svg>

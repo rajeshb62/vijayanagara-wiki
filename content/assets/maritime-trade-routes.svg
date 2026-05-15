@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 680" width="980" height="680">
+<rect width="980" height="680" fill="#ffffff"/>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .title { font-weight: bold; font-size: 16px; }
+  .sub { font-size: 12px; fill: #495057; }
+  .label { font-size: 13px; }
+  .small { font-size: 11px; fill: #495057; }
+  .tiny { font-size: 10px; fill: #868e96; }
+  .zone-label { font-size: 13px; font-weight: bold; }
+</style>
+<ellipse cx="490.0" cy="400.0" rx="450.0" ry="240.0" fill="#e7f5ff" stroke="#74c0fc" stroke-width="1"  opacity="0.3"/>
+<ellipse cx="100.0" cy="230.0" rx="20.0" ry="20.0" fill="#ffc9c9" stroke="#fa5252" stroke-width="2"  />
+<ellipse cx="97.0" cy="327.0" rx="17.0" ry="17.0" fill="#ffc9c9" stroke="#fa5252" stroke-width="2"  />
+<ellipse cx="311.0" cy="251.0" rx="11.0" ry="11.0" fill="#fff3bf" stroke="#fab005" stroke-width="2"  />
+<ellipse cx="320.0" cy="220.0" rx="10.0" ry="10.0" fill="#fff3bf" stroke="#fab005" stroke-width="2"  />
+<ellipse cx="343.0" cy="293.0" rx="13.0" ry="13.0" fill="#ffc9c9" stroke="#fa5252" stroke-width="2"  />
+<ellipse cx="370.0" cy="330.0" rx="10.0" ry="10.0" fill="#fff3bf" stroke="#fab005" stroke-width="2"  />
+<ellipse cx="402.0" cy="372.0" rx="12.0" ry="12.0" fill="#ffc9c9" stroke="#fa5252" stroke-width="2"  />
+<ellipse cx="424.0" cy="424.0" rx="14.0" ry="14.0" fill="#ffd8a8" stroke="#fd7e14" stroke-width="2"  />
+<ellipse cx="442.0" cy="462.0" rx="12.0" ry="12.0" fill="#ffc9c9" stroke="#fa5252" stroke-width="2"  />
+<ellipse cx="470.0" cy="500.0" rx="10.0" ry="10.0" fill="#ffd8a8" stroke="#fd7e14" stroke-width="2"  />
+<ellipse cx="612.0" cy="412.0" rx="12.0" ry="12.0" fill="#fff3bf" stroke="#fab005" stroke-width="2"  />
+<ellipse cx="223.0" cy="213.0" rx="13.0" ry="13.0" fill="#d0bfff" stroke="#7950f2" stroke-width="2"  />
+<ellipse cx="797.0" cy="357.0" rx="17.0" ry="17.0" fill="#b2f2bb" stroke="#51cf66" stroke-width="2"  />
+<ellipse cx="838.0" cy="518.0" rx="18.0" ry="18.0" fill="#c3fae8" stroke="#20c997" stroke-width="2"  />
+<ellipse cx="532.0" cy="512.0" rx="12.0" ry="12.0" fill="#c3fae8" stroke="#20c997" stroke-width="2"  />
+<ellipse cx="813.0" cy="423.0" rx="13.0" ry="13.0" fill="#c3fae8" stroke="#20c997" stroke-width="2"  />
+<ellipse cx="500.0" cy="310.0" rx="10.0" ry="10.0" fill="#ff8787" stroke="#fa5252" stroke-width="2"  />
+<path d="M 120 230 L 200 220 L 280 240 L 320 280" fill="none" stroke="#1971c2" stroke-width="2"  />
+<polygon points="320,280 312.5868093975141,276.99257500655204 316.99257500655204,272.5868093975141" fill="#1971c2" stroke="none"/>
+<path d="M 340 306 L 360 326 L 370 346 L 390 360" fill="none" stroke="#1971c2" stroke-width="2" stroke-dasharray="8,5" />
+<polygon points="390,360 382.17696541959555,358.32664111625877 385.7500335078899,353.22225813298104" fill="#1971c2" stroke="none"/>
+<path d="M 414 384 L 424 394 L 419 404 L 424 410" fill="none" stroke="#1971c2" stroke-width="2" stroke-dasharray="8,5" />
+<polygon points="424,410 416.88953330618284,406.33376713831257 421.67608462181545,402.3449743752854" fill="#1971c2" stroke="none"/>
+<path d="M 438 438 L 448 443 L 443 448 L 448 450" fill="none" stroke="#1971c2" stroke-width="2" stroke-dasharray="8,5" />
+<polygon points="448,450 440.00151995720006,450.15593910648516 442.3155414217553,444.37088544509703" fill="#1971c2" stroke="none"/>
+<path d="M 454 474 L 474 482 L 469 486 L 474 490" fill="none" stroke="#1971c2" stroke-width="2" stroke-dasharray="8,5" />
+<polygon points="474,490 466.3000359065719,487.8296191670774 470.19231926444496,482.96426496973606" fill="#1971c2" stroke="none"/>
+<path d="M 454 462 L 494 442 L 544 432 L 594 410" fill="none" stroke="#1971c2" stroke-width="2" stroke-dasharray="8,5" />
+<polygon points="594,410 588.5101826396965,415.81909832796373 586.000841782878,410.1160509261035" fill="#1971c2" stroke="none"/>
+<path d="M 624 410 L 674 395 L 724 370 L 774 350" fill="none" stroke="#1971c2" stroke-width="2" stroke-dasharray="8,5" />
+<polygon points="774,350 768.3155414217554,355.62911455490297 766.0015199572001,349.84406089351484" fill="#1971c2" stroke="none"/>
+<path d="M 814 374 L 829 414 L 834 454 L 844 500" fill="none" stroke="#1971c2" stroke-width="2" stroke-dasharray="8,5" />
+<polygon points="844,500 839.390471526838,493.461479735054 845.4789579233502,492.1378957358122" fill="#1971c2" stroke="none"/>
+<path d="M 438 430 L 378 400 L 278 350 L 188 300 L 88 260" fill="none" stroke="#e03131" stroke-width="2" stroke-dasharray="3,3" />
+<polygon points="88,260 95.99848004279993,259.84406089351484 93.68445857824466,265.62911455490297" fill="#e03131" stroke="none"/>
+<path d="M 120 230 L 150 220 L 180 225 L 210 220" fill="none" stroke="#1971c2" stroke-width="2" stroke-dasharray="8,5" />
+<polygon points="210,220 203.24392810520345,224.28433105074063 202.2196084073847,218.13841286382802" fill="#1971c2" stroke="none"/>
+<path d="M 236 220 L 276 250 L 336 300 L 390 360" fill="none" stroke="#1971c2" stroke-width="2" stroke-dasharray="8,5" />
+<polygon points="390,360 382.75512244047724,356.6071031333794 387.386360428946,352.4389889437575" fill="#1971c2" stroke="none"/>
+<path d="M 80 485 L 130 485" fill="none" stroke="#1971c2" stroke-width="2" stroke-dasharray="8,5" />
+<path d="M 80 505 L 130 505" fill="none" stroke="#e03131" stroke-width="2" stroke-dasharray="3,3" />
+<ellipse cx="87.0" cy="532.0" rx="7.0" ry="7.0" fill="#ff8787" stroke="#fa5252" stroke-width="2"  />
+<ellipse cx="86.0" cy="551.0" rx="6.0" ry="6.0" fill="#ffc9c9" stroke="#fa5252" stroke-width="2"  />
+<ellipse cx="86.0" cy="571.0" rx="6.0" ry="6.0" fill="#fff3bf" stroke="#fab005" stroke-width="2"  />
+<ellipse cx="369.0" cy="529.0" rx="9.0" ry="9.0" fill="#c3fae8" stroke="#20c997" stroke-width="1"  opacity="0.6"/>
+<text x="160" y="62.400000000000006" font-size="28" fill="#1e1e1e"  class="title">Indian Ocean Trade — Vijayanagara Connections (c. 1500)</text>
+<text x="230" y="99.4" font-size="18" fill="#495057"  class="label">Ports, commodities, monsoon routes, and the Portuguese disruption</text>
+<text x="140" y="132.8" font-size="16" fill="#868e96"  class="label">WEST ← → EAST</text>
+<text x="70" y="191.2" font-size="14" fill="#e03131"  class="label">ORMUZ</text>
+<text x="97.5" y="263.8" font-size="11" fill="#495057" text-anchor="middle" class="label">Horses</text>
+<text x="97.5" y="278.1" font-size="11" fill="#495057" text-anchor="middle" class="label">Dates, Wine</text>
+<text x="68" y="306.2" font-size="14" fill="#e03131"  class="label">ADEN</text>
+<text x="280" y="274.6" font-size="12" fill="#1e1e1e"  class="label">Dabhol</text>
+<text x="300" y="201.6" font-size="12" fill="#1e1e1e"  class="label">Chaul</text>
+<text x="315" y="320.4" font-size="13" fill="#1e1e1e"  class="label">GOA</text>
+<text x="350.0" y="338.0" font-size="10" fill="#868e96" text-anchor="middle" class="label">(Portuguese</text>
+<text x="350.0" y="351.0" font-size="10" fill="#868e96" text-anchor="middle" class="label">since 1510)</text>
+<text x="340" y="354.6" font-size="12" fill="#1e1e1e"  class="label">Bhatkal</text>
+<text x="365" y="400.4" font-size="13" fill="#1e1e1e"  class="label">Cannanore</text>
+<text x="370" y="418.0" font-size="10" fill="#868e96"  class="label">(St. Angelo)</text>
+<text x="385" y="452.4" font-size="13" fill="#1e1e1e"  class="label">Calicut</text>
+<text x="415.0" y="468.0" font-size="10" fill="#868e96" text-anchor="middle" class="label">Pepper hub</text>
+<text x="415.0" y="481.0" font-size="10" fill="#868e96" text-anchor="middle" class="label">Zamorin's port</text>
+<text x="405" y="488.4" font-size="13" fill="#1e1e1e"  class="label">Cochin</text>
+<text x="425.0" y="504.0" font-size="10" fill="#868e96" text-anchor="middle" class="label">Portuguese HQ</text>
+<text x="425.0" y="517.0" font-size="10" fill="#868e96" text-anchor="middle" class="label">Shipyards</text>
+<text x="435" y="525.6" font-size="12" fill="#1e1e1e"  class="label">Coulam</text>
+<text x="580" y="440.4" font-size="13" fill="#1e1e1e"  class="label">Pulicat</text>
+<text x="610.0" y="456.0" font-size="10" fill="#868e96" text-anchor="middle" class="label">Printed cottons</text>
+<text x="610.0" y="469.0" font-size="10" fill="#868e96" text-anchor="middle" class="label">Gem trade</text>
+<text x="190" y="185.4" font-size="13" fill="#1e1e1e"  class="label">Cambay</text>
+<text x="220.0" y="238.0" font-size="10" fill="#868e96" text-anchor="middle" class="label">Gujarat</text>
+<text x="220.0" y="251.0" font-size="10" fill="#868e96" text-anchor="middle" class="label">Indigo, textiles</text>
+<text x="760" y="326.2" font-size="14" fill="#2f9e44"  class="label">BENGAL</text>
+<text x="790.0" y="388.0" font-size="10" fill="#868e96" text-anchor="middle" class="label">Sugar, ginger</text>
+<text x="790.0" y="401.0" font-size="10" fill="#868e96" text-anchor="middle" class="label">Eunuch trade</text>
+<text x="800" y="551.2" font-size="14" fill="#087f5b"  class="label">MALACCA</text>
+<text x="495" y="537.6" font-size="12" fill="#1e1e1e"  class="label">Ceylon</text>
+<text x="480" y="554.0" font-size="10" fill="#868e96"  class="label">Sapphires</text>
+<text x="780" y="449.6" font-size="12" fill="#1e1e1e"  class="label">Pegu</text>
+<text x="770" y="466.0" font-size="10" fill="#868e96"  class="label">Rubies</text>
+<text x="462" y="290.4" font-size="13" fill="#1e1e1e"  class="label">Vijayanagar</text>
+<text x="190" y="228.8" font-size="11" fill="#1971c2"  class="label">Horses</text>
+<text x="230.0" y="358.8" font-size="11" fill="#e03131" text-anchor="middle" class="label">Old spice route</text>
+<text x="230.0" y="373.1" font-size="11" fill="#e03131" text-anchor="middle" class="label">to Cairo/Venice</text>
+<text x="160" y="393.0" font-size="10" fill="#e03131"  class="label">(disrupted)</text>
+<text x="360" y="174.6" font-size="12" fill="#339af0"  class="label">February sailing → August return</text>
+<text x="80" y="471.2" font-size="14" fill="#1e1e1e"  class="label">Legend:</text>
+<text x="138" y="489.6" font-size="12" fill="#1e1e1e"  class="label">Sea route</text>
+<text x="138" y="509.6" font-size="12" fill="#1e1e1e"  class="label">Old spice route</text>
+<text x="102" y="532.6" font-size="12" fill="#1e1e1e"  class="label">Vijayanagar</text>
+<text x="100" y="551.6" font-size="12" fill="#1e1e1e"  class="label">Port / Fort</text>
+<text x="100" y="571.6" font-size="12" fill="#1e1e1e"  class="label">Trading port</text>
+<text x="330" y="550.0" font-size="10" fill="#868e96"  class="label">Maldives</text>
+<text x="325" y="564.0" font-size="10" fill="#868e96"  class="label">Coir rope</text>
+</svg>

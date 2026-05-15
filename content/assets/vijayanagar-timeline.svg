@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 755 461" width="755" height="461">
+<rect width="755" height="461" fill="#ffffff"/>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}</style>
+<path d="M 55 115 L 675 115" fill="none" stroke="#1e1e1e" stroke-width="3"  />
+<path d="M 55 110 L 55 120" fill="none" stroke="#1e1e1e" stroke-width="2"  />
+<path d="M 255 110 L 255 120" fill="none" stroke="#1e1e1e" stroke-width="2"  />
+<path d="M 335 110 L 335 120" fill="none" stroke="#1e1e1e" stroke-width="2"  />
+<path d="M 415 110 L 415 120" fill="none" stroke="#1e1e1e" stroke-width="2"  />
+<path d="M 515 110 L 515 120" fill="none" stroke="#1e1e1e" stroke-width="2"  />
+<path d="M 635 110 L 635 120" fill="none" stroke="#1e1e1e" stroke-width="2"  />
+<path d="M 395 110 L 395 120" fill="none" stroke="#868e96" stroke-width="2"  />
+<path d="M 440 110 L 440 120" fill="none" stroke="#868e96" stroke-width="2"  />
+<rect x="55" y="145" width="280" height="30" rx="8" fill="#a5d8ff" stroke="#74c0fc" stroke-width="2"  />
+<rect x="335" y="145" width="60" height="30" rx="8" fill="#ffd8a8" stroke="#ffc078" stroke-width="2"  />
+<rect x="395" y="145" width="240" height="30" rx="8" fill="#b2f2bb" stroke="#8ce99a" stroke-width="2"  />
+<path d="M 255 195 L 255 202" fill="none" stroke="#6741d9" stroke-width="1"  />
+<path d="M 265 211 L 265 217" fill="none" stroke="#e8590c" stroke-width="1"  />
+<path d="M 395 195 L 395 202" fill="none" stroke="#c92a2a" stroke-width="1"  />
+<path d="M 440 211 L 440 217" fill="none" stroke="#c92a2a" stroke-width="1"  />
+<rect x="415" y="235" width="95" height="35" rx="8" fill="#ff8787" stroke="#fa5252" stroke-width="2"  />
+<path d="M 460 285 L 460 292" fill="none" stroke="#1971c2" stroke-width="1"  />
+<path d="M 415 301 L 415 307" fill="none" stroke="#6741d9" stroke-width="1"  />
+<path d="M 440 317 L 440 322" fill="none" stroke="#2f9e44" stroke-width="1"  />
+<path d="M 515 195 L 515 202" fill="none" stroke="#1971c2" stroke-width="1"  />
+<path d="M 635 180 L 635 210" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="8,5" />
+<rect x="75" y="360" width="16" height="10" rx="0" fill="#a5d8ff" stroke="#74c0fc" stroke-width="1"  />
+<rect x="75" y="377" width="16" height="10" rx="0" fill="#ff8787" stroke="#fa5252" stroke-width="1"  />
+<path d="M 75 395 L 91 395" fill="none" stroke="#6741d9" stroke-width="2"  />
+<path d="M 75 413 L 91 413" fill="none" stroke="#e03131" stroke-width="2" stroke-dasharray="8,5" />
+<text x="145" y="57.6" font-size="22" fill="#1e1e1e" >Timeline of the Vijayanagara Empire (c. 1336–1565)</text>
+<text x="195" y="82.6" font-size="12" fill="#495057" >Three dynasties, key events, and the foreign observers</text>
+<text x="40" y="133.8" font-size="11" fill="#1e1e1e" >1336</text>
+<text x="233" y="133.8" font-size="11" fill="#1e1e1e" >1443</text>
+<text x="320" y="133.8" font-size="11" fill="#1e1e1e" >1485</text>
+<text x="400" y="133.8" font-size="11" fill="#1e1e1e" >1509</text>
+<text x="500" y="133.8" font-size="11" fill="#1e1e1e" >1529</text>
+<text x="620" y="133.8" font-size="11" fill="#1e1e1e" >1565</text>
+<text x="380" y="133.8" font-size="11" fill="#868e96" >1498</text>
+<text x="427" y="133.8" font-size="11" fill="#868e96" >1510</text>
+<text x="145" y="159.6" font-size="12" fill="#1971c2" >SANGAMA DYNASTY</text>
+<text x="338" y="158.8" font-size="11" fill="#e8590c" >SALUVA</text>
+<text x="340" y="173.4" font-size="8" fill="#868e96" >1485-1505</text>
+<text x="445" y="159.6" font-size="12" fill="#2f9e44" >TUḶUVA DYNASTY</text>
+<text x="455" y="173.4" font-size="8" fill="#868e96" >1505-1570</text>
+<text x="175" y="193.0" font-size="10" fill="#1e1e1e" >Deva Raya II (1424-46) — peak</text>
+<text x="235" y="207.2" font-size="9" fill="#6741d9" >← Abd al-Razzaq visits (1443)</text>
+<text x="275" y="222.2" font-size="9" fill="#e8590c" >← Nikitin in Deccan (1466-72)</text>
+<text x="380" y="207.2" font-size="9" fill="#c92a2a" >Vasco da Gama →</text>
+<text x="425" y="222.2" font-size="9" fill="#c92a2a" >Portuguese take Goa →</text>
+<text x="420" y="248.0" font-size="10" fill="#fff" >KṚṢṆA DEVA</text>
+<text x="420" y="261.0" font-size="10" fill="#fff" >RĀYA</text>
+<text x="435" y="279.4" font-size="8" fill="#c92a2a" >1509-1529</text>
+<text x="455" y="297.2" font-size="9" fill="#1971c2" >← Paes at Vijayanagar</text>
+<text x="405" y="312.2" font-size="9" fill="#6741d9" >← Barbosa writes (1518)</text>
+<text x="445" y="327.2" font-size="9" fill="#2f9e44" >← Battle of Raichur (1520)</text>
+<text x="495" y="193.0" font-size="10" fill="#1e1e1e" >Achyuta Deva Raya (1529-42)</text>
+<text x="485" y="207.2" font-size="9" fill="#1971c2" >← Nuniz writes (1535-37)</text>
+<text x="595" y="163.0" font-size="10" fill="#e03131" >Battle of</text>
+<text x="595" y="176.0" font-size="10" fill="#e03131" >Talikota (1565)</text>
+<text x="75" y="348.8" font-size="11" fill="#1e1e1e" >Legend:</text>
+<text x="97" y="367.0" font-size="10" fill="#1e1e1e" >Dynasty period</text>
+<text x="97" y="383.0" font-size="10" fill="#1e1e1e" >Notable reign</text>
+<text x="97" y="399.0" font-size="10" fill="#1e1e1e" >Foreign visitor</text>
+<text x="97" y="417.0" font-size="10" fill="#1e1e1e" >Battle / Event</text>
+</svg>
