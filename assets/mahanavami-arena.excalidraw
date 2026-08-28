@@ -1,0 +1,116 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "hermes-agent",
+  "elements": [
+    {"type": "text", "id": "t", "x": 100, "y": 15, "width": 500, "height": 30,
+     "text": "Mahanavami Festival — The Arena at Vijayanagar", "fontSize": 22, "fontFamily": 1,
+     "strokeColor": "#1e1e1e", "originalText": "", "autoResize": true},
+
+    {"type": "text", "id": "sub", "x": 120, "y": 48, "width": 450, "height": 18,
+     "text": "The House of Victory, the arena, and the nine-night spectacle (based on Paes, c. 1520)", "fontSize": 12, "fontFamily": 1,
+     "strokeColor": "#495057", "originalText": "", "autoResize": true},
+
+    {"type": "rectangle", "id": "arena_bg", "x": 15, "y": 85, "width": 680, "height": 430,
+     "backgroundColor": "#fff9db", "fillStyle": "solid", "strokeColor": "#fab005", "strokeWidth": 1, "roundness": {"type": 3}},
+    {"type": "text", "id": "arena_label", "x": 300, "y": 85, "width": 60, "height": 14,
+     "text": "THE ARENA", "fontSize": 11, "fontFamily": 1, "strokeColor": "#e67700",
+     "originalText": "THE ARENA", "autoResize": true},
+
+    {"type": "text", "id": "arena_note", "x": 130, "y": 480, "width": 160, "height": 28,
+     "text": "Wrestlers, dancing-women,\nelephants, horses", "fontSize": 10, "fontFamily": 1, "strokeColor": "#868e96",
+     "originalText": "Wrestlers, dancing-women,\nelephants, horses", "autoResize": true},
+
+    {"type": "rectangle", "id": "house_victory", "x": 280, "y": 105, "width": 150, "height": 80,
+     "backgroundColor": "#ffc9c9", "fillStyle": "solid", "strokeColor": "#fa5252", "strokeWidth": 2, "roundness": {"type": 3}},
+    {"type": "text", "id": "hv_title", "x": 295, "y": 115, "width": 100, "height": 14,
+     "text": "House of Victory", "fontSize": 12, "fontFamily": 1, "strokeColor": "#c92a2a",
+     "originalText": "House of Victory", "autoResize": true},
+    {"type": "text", "id": "hv_detail", "x": 295, "y": 132, "width": 120, "height": 40,
+     "text": "Pillars shaped like\nelephants\nStone staircases", "fontSize": 9, "fontFamily": 1, "strokeColor": "#868e96",
+     "originalText": "Pillars shaped like\nelephants\nStone staircases", "autoResize": true},
+
+    {"type": "rectangle", "id": "throne", "x": 320, "y": 190, "width": 70, "height": 30,
+     "backgroundColor": "#ffec99", "fillStyle": "solid", "strokeColor": "#fab005", "strokeWidth": 2},
+    {"type": "text", "id": "throne_lab", "x": 322, "y": 195, "width": 50, "height": 14,
+     "text": "THRONE", "fontSize": 10, "fontFamily": 1, "strokeColor": "#e67700",
+     "originalText": "THRONE", "autoResize": true},
+    {"type": "text", "id": "throne_detail", "x": 405, "y": 190, "width": 130, "height": 40,
+     "text": "Golden lions, rubies,\npearls, seed-pearls.\nIdol embowered in roses.", "fontSize": 8, "fontFamily": 1, "strokeColor": "#868e96",
+     "originalText": "Golden lions, rubies,\npearls, seed-pearls.\nIdol embowered in roses.", "autoResize": true},
+
+    {"type": "rectangle", "id": "king_platform", "x": 300, "y": 105, "width": 20, "height": 80,
+     "backgroundColor": "#ff8787", "fillStyle": "solid", "strokeColor": "#fa5252", "strokeWidth": 2},
+    {"type": "text", "id": "king_plat_lab", "x": 280, "y": 90, "width": 55, "height": 14,
+     "text": "KING sits here", "fontSize": 9, "fontFamily": 1, "strokeColor": "#c92a2a",
+     "originalText": "KING sits here", "autoResize": true},
+
+    {"type": "text", "id": "horse_area", "x": 380, "y": 240, "width": 120, "height": 26,
+     "text": "HORSES (100+) parade\n  & circle 3× around", "fontSize": 10, "fontFamily": 1, "strokeColor": "#495057",
+     "originalText": "HORSES (100+) parade\n  & circle 3× around", "autoResize": true},
+
+    {"type": "text", "id": "elephant_area", "x": 100, "y": 240, "width": 110, "height": 26,
+     "text": "ELEPHANTS\n  caparisoned in velvet", "fontSize": 10, "fontFamily": 1, "strokeColor": "#495057",
+     "originalText": "ELEPHANTS\n  caparisoned in velvet", "autoResize": true},
+
+    {"type": "text", "id": "dancers_area", "x": 100, "y": 310, "width": 120, "height": 26,
+     "text": "DANCING-WOMEN 60\n  maidens with lamps", "fontSize": 10, "fontFamily": 1, "strokeColor": "#495057",
+     "originalText": "DANCING-WOMEN 60\n  maidens with lamps", "autoResize": true},
+
+    {"type": "text", "id": "wrestling_area", "x": 380, "y": 310, "width": 130, "height": 26,
+     "text": "WRESTLERS (mallayuddha)\n  blows break teeth", "fontSize": 10, "fontFamily": 1, "strokeColor": "#495057",
+     "originalText": "WRESTLERS (mallayuddha)\n  blows break teeth", "autoResize": true},
+
+    {"type": "text", "id": "sacrifice_area", "x": 480, "y": 170, "width": 130, "height": 26,
+     "text": "SACRIFICE (bali)\n  24 buffalo, 150 sheep/day\n  Last day: 250 buffalo, 4500 sheep", "fontSize": 9, "fontFamily": 1, "strokeColor": "#e03131",
+     "originalText": "SACRIFICE (bali)\n  24 buffalo, 150 sheep/day\n  Last day: 250 buffalo, 4500 sheep", "autoResize": true},
+
+    {"type": "text", "id": "torches_label", "x": 50, "y": 390, "width": 140, "height": 26,
+     "text": "TORCHES & FLAMBEAUX\n  → arena lit \"as day\"", "fontSize": 10, "fontFamily": 1, "strokeColor": "#e8590c",
+     "originalText": "TORCHES & FLAMBEAUX\n  → arena lit \"as day\"", "autoResize": true},
+
+    {"type": "text", "id": "fireworks_label", "x": 400, "y": 390, "width": 140, "height": 26,
+     "text": "FIREWORKS\n  Rockets, bombs,\n  \"castles that burn\"", "fontSize": 10, "fontFamily": 1, "strokeColor": "#e8590c",
+     "originalText": "FIREWORKS\n  Rockets, bombs,\n  \"castles that burn\"", "autoResize": true},
+
+    {"type": "ellipse", "id": "fire_icon1", "x": 440, "y": 420, "width": 10, "height": 10,
+     "backgroundColor": "#ff8787", "fillStyle": "solid", "strokeColor": "#fa5252", "strokeWidth": 1},
+    {"type": "ellipse", "id": "fire_icon2", "x": 465, "y": 415, "width": 8, "height": 8,
+     "backgroundColor": "#ffc9c9", "fillStyle": "solid", "strokeColor": "#fa5252", "strokeWidth": 1},
+    {"type": "ellipse", "id": "fire_icon3", "x": 450, "y": 408, "width": 6, "height": 6,
+     "backgroundColor": "#ffec99", "fillStyle": "solid", "strokeColor": "#fab005", "strokeWidth": 1},
+
+    {"type": "rectangle", "id": "queens_area", "x": 15, "y": 160, "width": 80, "height": 60,
+     "backgroundColor": "#f8f0fc", "fillStyle": "solid", "strokeColor": "#cc5de8", "strokeWidth": 1, "roundness": {"type": 3}},
+    {"type": "text", "id": "queens_label", "x": 18, "y": 175, "width": 65, "height": 28,
+     "text": "QUEENS'\nSEALED VIEWING", "fontSize": 8, "fontFamily": 1, "strokeColor": "#862e9c",
+     "originalText": "QUEENS'\nSEALED VIEWING", "autoResize": true},
+
+    {"type": "arrow", "id": "arrow_sac", "x": 480, "y": 185, "width": 50, "height": -20,
+     "points": [[0,0],[25,-10],[50,-20]],
+     "strokeColor": "#e03131", "strokeWidth": 1, "endArrowhead": "arrow"},
+    {"type": "arrow", "id": "arrow_queens", "x": 95, "y": 190, "width": 25, "height": -15,
+     "points": [[0,0],[12,-7],[25,-15]],
+     "strokeColor": "#862e9c", "strokeWidth": 1, "endArrowhead": "arrow"},
+
+    {"type": "line", "id": "wall_line", "x": 15, "y": 460, "width": 680, "height": 5,
+     "points": [[0,0],[100,5],[300,0],[500,5],[680,0]],
+     "strokeColor": "#495057", "strokeWidth": 3},
+    {"type": "text", "id": "wall_lab", "x": 250, "y": 465, "width": 140, "height": 14,
+     "text": "PALACE WALL (battlements with lamps)", "fontSize": 10, "fontFamily": 1, "strokeColor": "#495057",
+     "originalText": "PALACE WALL", "autoResize": true},
+
+    {"type": "text", "id": "review_section", "x": 80, "y": 520, "width": 500, "height": 18,
+     "text": "Tenth Day — Military Review: King rides 1 league to tent of Mecca velvet. Whole army arrays from tent to palace.", "fontSize": 11, "fontFamily": 1, "strokeColor": "#495057",
+     "originalText": "Tenth Day — Military Review", "autoResize": true},
+    {"type": "line", "id": "review_arrow", "x": 200, "y": 538, "width": 260, "height": 1,
+     "points": [[0,0],[260,0]],
+     "strokeColor": "#adb5bd", "strokeWidth": 1, "strokeStyle": "dotted", "endArrowhead": "arrow"},
+    {"type": "text", "id": "tent_label", "x": 470, "y": 540, "width": 140, "height": 14,
+     "text": "TENT (1 league away)", "fontSize": 10, "fontFamily": 1, "strokeColor": "#868e96",
+     "originalText": "TENT", "autoResize": true}
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff"
+  }
+}

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>PAES-VIS-002 Kanara seaports</title>
+<style>
+  :root {
+    --sea: #7aa3b8;
+    --sea-deep: #5d8aa0;
+    --land: #d8c4a0;
+    --ghat: #6b7d5a;
+    --ink: #2a241c;
+    --paper: #efe4cc;
+    --rule: #8a7350;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    background: #1a1713;
+  }
+  .sheet {
+    width: 1600px;
+    height: 900px;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+    position: relative;
+    overflow: hidden;
+  }
+  .frame {
+    position: absolute;
+    inset: 22px;
+    border: 2px solid var(--rule);
+  }
+  .inner {
+    position: absolute;
+    inset: 30px;
+    border: 1px solid rgba(138,115,80,.45);
+  }
+  h1 {
+    position: absolute;
+    top: 42px;
+    left: 56px;
+    right: 420px;
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: .02em;
+    font-weight: 600;
+  }
+  .sub {
+    position: absolute;
+    top: 78px;
+    left: 56px;
+    right: 420px;
+    font-size: 15px;
+    line-height: 1.35;
+    max-width: 980px;
+  }
+  .map {
+    position: absolute;
+    left: 48px;
+    top: 150px;
+    width: 1100px;
+    height: 700px;
+  }
+  svg { width: 100%; height: 100%; display: block; }
+  .legend {
+    position: absolute;
+    top: 42px;
+    right: 48px;
+    width: 360px;
+    background: rgba(255,250,238,.72);
+    border: 1px solid var(--rule);
+    padding: 14px 16px 12px;
+    font-size: 13.5px;
+    line-height: 1.35;
+  }
+  .legend h2 {
+    margin: 0 0 8px;
+    font-size: 14px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 3px 0; vertical-align: top; }
+  th { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #5a4a34; font-weight: 600; }
+  td.paes { font-style: italic; width: 42%; }
+  .note {
+    position: absolute;
+    left: 56px;
+    bottom: 40px;
+    right: 430px;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #3d3428;
+  }
+  .compass {
+    position: absolute;
+    right: 72px;
+    bottom: 56px;
+    width: 300px;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="frame"></div>
+  <div class="inner"></div>
+  <h1>Kanara seaports named by Domingos Paes (c. 1520)</h1>
+  <p class="sub">Paes listed seven west-coast ports of the kingdom of Narsymga that were at peace with the Portuguese, some with factories. The map places them in geographic order, north to south, along the Karnataka coast. Each modern name sits above Paes’s Portuguese spelling as Sewell printed it.</p>
+
+  <div class="legend">
+    <h2>Name key</h2>
+    <table>
+      <tr><th>Paes / Sewell</th><th>Place</th></tr>
+      <tr><td class="paes">Amcola</td><td>Ankola</td></tr>
+      <tr><td class="paes">Mirgeo</td><td>Mirjan</td></tr>
+      <tr><td class="paes">Honor</td><td>Honnavar</td></tr>
+      <tr><td class="paes">Batecalla</td><td>Bhatkal</td></tr>
+      <tr><td class="paes">Bacanor</td><td>Basrur</td></tr>
+      <tr><td class="paes">Bracalor</td><td>Barkur</td></tr>
+      <tr><td class="paes">Mamgalor</td><td>Mangaluru</td></tr>
+    </table>
+    <p style="margin:10px 0 0;font-size:12.5px;">Paes’s written order is Amcola, Mirgeo, Honor, Batecalla, Mamgalor, Bracalor, Bacanor — not a strict coastal sequence. The map follows the shore, not his list order. Batecala is the start of the inland ox-road.</p>
+  </div>
+
+  <div class="map">
+    <svg viewBox="0 0 1100 700" xmlns="http://www.w3.org/2000/svg">
+      <!-- sea -->
+      <rect x="0" y="0" width="430" height="700" fill="#7aa3b8"/>
+      <text x="70" y="80" fill="#2a4a58" font-size="18" font-family="Georgia, serif" letter-spacing="3">ARABIAN SEA</text>
+      <!-- land -->
+      <path d="M360,0 C390,80 370,140 400,200 C420,250 390,300 415,360 C440,430 400,490 430,560 C450,620 420,670 440,700 L1100,700 L1100,0 Z" fill="#d8c4a0"/>
+      <!-- ghat band -->
+      <path d="M620,0 C650,90 630,180 670,270 C700,350 660,430 700,520 C730,600 690,650 720,700 L980,700 C940,620 960,520 920,430 C880,330 910,220 870,120 C840,50 860,0 840,0 Z" fill="#6b7d5a" opacity="0.88"/>
+      <text x="780" y="250" fill="#efe4cc" font-size="16" font-family="Georgia, serif" transform="rotate(78 780 250)">serra / Western Ghats</text>
+      <!-- plateau hint -->
+      <text x="990" y="360" fill="#3d3428" font-size="14" font-family="Georgia, serif" writing-mode="tb">Deccan plateau</text>
+      <!-- Goa context -->
+      <circle cx="390" cy="42" r="5" fill="#2a241c"/>
+      <text x="404" y="38" font-size="14" font-family="Georgia, serif" fill="#2a241c">Goa (Portuguese India)</text>
+      <text x="404" y="54" font-size="12" font-family="Georgia, serif" fill="#5a4a34">not in Paes’s factory list</text>
+
+      <!-- ports: y from N to S. Coast x ~400-430 -->
+      <!-- Ankola 14.66 -->
+      <circle cx="398" cy="130" r="6" fill="#2a241c"/>
+      <line x1="398" y1="130" x2="470" y2="118" stroke="#2a241c" stroke-width="1"/>
+      <text x="476" y="114" font-size="16" font-family="Georgia, serif" font-weight="700">Ankola</text>
+      <text x="476" y="130" font-size="13" font-family="Georgia, serif" font-style="italic">Amcola</text>
+
+      <!-- Mirjan 14.49 -->
+      <circle cx="404" cy="175" r="6" fill="#2a241c"/>
+      <line x1="404" y1="175" x2="470" y2="172" stroke="#2a241c" stroke-width="1"/>
+      <text x="476" y="168" font-size="16" font-family="Georgia, serif" font-weight="700">Mirjan</text>
+      <text x="476" y="184" font-size="13" font-family="Georgia, serif" font-style="italic">Mirgeo</text>
+
+      <!-- Honnavar 14.28 -->
+      <circle cx="408" cy="230" r="6" fill="#2a241c"/>
+      <line x1="408" y1="230" x2="470" y2="228" stroke="#2a241c" stroke-width="1"/>
+      <text x="476" y="224" font-size="16" font-family="Georgia, serif" font-weight="700">Honnavar</text>
+      <text x="476" y="240" font-size="13" font-family="Georgia, serif" font-style="italic">Honor</text>
+
+      <!-- Bhatkal 13.99 -->
+      <circle cx="416" cy="300" r="7" fill="#6b2a12"/>
+      <line x1="416" y1="300" x2="470" y2="298" stroke="#6b2a12" stroke-width="1.4"/>
+      <text x="476" y="292" font-size="16" font-family="Georgia, serif" font-weight="700">Bhatkal</text>
+      <text x="476" y="308" font-size="13" font-family="Georgia, serif" font-style="italic">Batecalla / Batecala</text>
+      <!-- inland road -->
+      <path d="M416,300 C530,318 600,312 680,296" fill="none" stroke="#6b2a12" stroke-width="2" stroke-dasharray="6 4"/>
+      <text x="545" y="268" font-size="13" font-family="Georgia, serif" fill="#6b2a12">inland ox-road (40 leagues toward Zambur)</text>
+
+      <!-- Basrur 13.63 -->
+      <circle cx="424" cy="390" r="6" fill="#2a241c"/>
+      <line x1="424" y1="390" x2="490" y2="388" stroke="#2a241c" stroke-width="1"/>
+      <text x="496" y="384" font-size="16" font-family="Georgia, serif" font-weight="700">Basrur</text>
+      <text x="496" y="400" font-size="13" font-family="Georgia, serif" font-style="italic">Bacanor</text>
+
+      <!-- Barkur 13.47 -->
+      <circle cx="428" cy="440" r="6" fill="#2a241c"/>
+      <line x1="428" y1="440" x2="490" y2="448" stroke="#2a241c" stroke-width="1"/>
+      <text x="496" y="444" font-size="16" font-family="Georgia, serif" font-weight="700">Barkur</text>
+      <text x="496" y="460" font-size="13" font-family="Georgia, serif" font-style="italic">Bracalor</text>
+
+      <!-- Mangaluru 12.87 -->
+      <circle cx="436" cy="560" r="6" fill="#2a241c"/>
+      <line x1="436" y1="560" x2="500" y2="568" stroke="#2a241c" stroke-width="1"/>
+      <text x="506" y="564" font-size="16" font-family="Georgia, serif" font-weight="700">Mangaluru</text>
+      <text x="506" y="580" font-size="13" font-family="Georgia, serif" font-style="italic">Mamgalor</text>
+
+      <!-- north arrow -->
+      <g transform="translate(80,560)">
+        <line x1="16" y1="70" x2="16" y2="8" stroke="#2a241c" stroke-width="1.5"/>
+        <polygon points="16,0 10,14 22,14" fill="#2a241c"/>
+        <text x="24" y="14" font-size="14" font-family="Georgia, serif">N</text>
+      </g>
+    </svg>
+  </div>
+
+  <p class="note">Identifications: Amcola = Ankola; Mirgeo = Mirjan (fort/estuary north of Honnavar); Honor = Honnavar; Batecalla = Bhatkal; Mamgalor = Mangaluru; Bracalor = Barkur (Portuguese Barcelor); Bacanor = Basrur. Factories are not drawn as Goa-scale forts.</p>
+  <div class="compass">
+    <strong>How to read the labels</strong><br/>
+    Roman = present-day name<br/>
+    Italic = Paes as Sewell printed it
+  </div>
+</div>
+</body>
+</html>
